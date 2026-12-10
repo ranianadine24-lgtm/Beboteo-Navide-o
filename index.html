@@ -174,14 +174,13 @@ sn.innerHTML=Array.from({length:40},()=>{const s=3+rnd()*5;return `<i style="lef
 </script>
 
 <script type="module">
-// ⬇️ Pega aquí la configuración de tu proyecto de Firebase
 const firebaseConfig = {
-  apiKey: "PEGA_AQUI",
-  authDomain: "PEGA_AQUI",
-  projectId: "PEGA_AQUI",
-  storageBucket: "PEGA_AQUI",
-  messagingSenderId: "PEGA_AQUI",
-  appId: "PEGA_AQUI"
+  apiKey: "AIzaSyBApPHv5n1ylc0NP122ze6ykBuCZ44U9A8",
+  authDomain: "furia-s-fest.firebaseapp.com",
+  projectId: "furia-s-fest",
+  storageBucket: "furia-s-fest.firebasestorage.app",
+  messagingSenderId: "281733567923",
+  appId: "1:281733567923:web:20e1a5e56b9739e39c67c6"
 };
 const lists=[...document.querySelectorAll(".qa")];
 const setAll=t=>lists.forEach(s=>{const ul=s.querySelector(".qs");ul.innerHTML="";const li=document.createElement("li");li.className="qempty";li.textContent=t;ul.append(li);});
